@@ -7,7 +7,7 @@ const {removeFromCart, getCart, addToCart} = require('../controllers/cartControl
 router.post('/cart/add', addToCart);
 
 
-router.post('/cart/remove', removeFromCart);
+router.delete('/cart/remove', removeFromCart);
 
 
 router.get('/cart', getCart);

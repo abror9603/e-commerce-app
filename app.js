@@ -4,6 +4,7 @@ const express = require("express");
 const session = require("express-session");
 const path = require("path");
 const {engine} = require("express-handlebars");
+const methodOverride = require("method-override");
 
 const authRouter = require("./routes/auth");
 const productRouter = require("./routes/product");
@@ -17,7 +18,8 @@ app.set("view engine", ".hbs");
 app.set("views", "views");
 
 app.use(express.json());
-app.use(express.urlencoded({extended: false}));
+app.use(express.urlencoded({extended: true}));
+app.use(methodOverride("_method"));
 app.use(express.static(path.join(__dirname, "public")));
 app.use(session({
     secret: "mysecretkey",

@@ -4,7 +4,7 @@
   {{#each cart}}
     <div class="cart-item">
       <p>{{name}} — {{quantity}} dona</p>
-      <form action="/cart/remove" method="POST">
+      <form action="/cart/remove?_method=DELETE" method="POST">
         <input type="hidden" name="product_id" value="{{id}}">
         <button type="submit">O‘chirish</button>
       </form>
