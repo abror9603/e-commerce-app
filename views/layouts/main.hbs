@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>My Shop</h1>
+    <nav>
+      <a href="/">Bosh sahifa</a>
+      <a href="/products">Mahsulotlar</a>
+      {{#if user}}
+        <a href="/cart">Savat</a>
+        <a href="/orders">Buyurtmalar</a>
+        <a href="/logout">Chiqish</a>
+      {{else}}
+        <a href="/login">Kirish</a>
+      {{/if}}
+    </nav>
+  </header>
+
+  <main>
+    {{{body}}}
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Shop</p>
+  </footer>
+</body>
+</html>

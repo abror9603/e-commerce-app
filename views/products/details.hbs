@@ -1,0 +1,15 @@
+{{#if product}}
+  <div class="product-detail">
+    <img src="{{product.image}}" alt="Mahsulot rasmi">
+    <h4>Maxulot nomi: {{product.name}}</h4>
+    <h5>Maxsulot narxi: {{product.price}} so‘m</h5>
+    <p>{{product.description}}</p>
+    <form action="/cart/add" method="POST">
+      <input type="hidden" name="product_id" value="{{product.id}}">
+      <input type="number" name="quantity" value="1" min="1">
+      <button type="submit">Savatga qo‘shish</button>
+    </form>
+  </div>
+{{else}}
+  <h1 class="no-product">Maxsulotlar mavjud emas</h1>
+{{/if}}

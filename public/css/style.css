@@ -1,0 +1,562 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  background-color: #1976d2;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Sarlavha */
+header h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+/* Navigatsiya */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #c8e6c9;
+}
+
+/* Asosiy kontent */
+main {
+  flex: 1;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #eee;
+  padding: 15px;
+  color: #555;
+  font-size: 14px;
+  border-top: 1px solid #ccc;
+}
+
+
+/* Bosh sahifa konteyneri */
+.main-page {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Sarlavhalar */
+.main-page h1 {
+  font-size: 32px;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.main-page h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Email matni */
+.main-page p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Chiqish (Logout) havolasi */
+.main-page a {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #d32f2f;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.main-page a:hover {
+  background-color: #b71c1c;
+}
+
+
+/* Kirish konteyner */
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Sarlavha */
+.login-container h2 {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 24px;
+}
+
+/* Input maydonlari */
+.login-container input[type="email"],
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Kirish tugmasi */
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+  background-color: #388e3c;
+}
+
+/* Pastdagi ro‘yxatdan o‘tish havolasi */
+.login-container p {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-container a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.login-container a:hover {
+  color: #0d47a1;
+}
+
+
+/* Ro'yxatdan o'tish konteyneri */
+.register-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Sarlavha */
+.register-container h2 {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 24px;
+}
+
+/* Input maydonlari */
+.register-container input[type="text"],
+.register-container input[type="email"],
+.register-container input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Ro'yxatdan o'tish tugmasi */
+.register-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.register-container button:hover {
+  background-color: #0d47a1;
+}
+
+/* Login havolasi */
+.register-container a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #4caf50;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.register-container a:hover {
+  color: #2e7d32;
+}
+
+
+/* Mahsulotlar containeri */
+.product {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px 0;
+  background-color: #fefefe;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  max-width: 300px;
+  text-align: center;
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 20px;
+}
+
+/* Mahsulot nomi */
+.product h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Mahsulot rasmi */
+.product img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Narx */
+.product p {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2e7d32;
+  margin: 5px 0;
+}
+
+/* "Ko‘proq" link */
+.product a {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #1976d2;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.product a:hover {
+  color: #0d47a1;
+}
+
+/* Savatga qo‘shish formasi */
+.product form {
+  margin-top: 10px;
+}
+
+/* Son kiritish inputi */
+.product input[type="number"] {
+  width: 60px;
+  padding: 5px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Tugma */
+.product button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 7px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.product button:hover {
+  background-color: #388e3c;
+}
+
+/* Mahsulot sahifasi konteyneri */
+.product-detail {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Mahsulot rasmi */
+.product-detail img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Mahsulot nomi */
+.product-detail h4 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Narx */
+.product-detail h5 {
+  font-size: 20px;
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+/* Tavsif */
+.product-detail p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Input va tugma formasi */
+.product-detail form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Son kiritish inputi */
+.product-detail input[type="number"] {
+  width: 80px;
+  padding: 7px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Tugma */
+.product-detail button {
+  background-color: #4caf50;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.product-detail button:hover {
+  background-color: #388e3c;
+}
+
+/* Maxsulot yo‘q bo‘lsa */
+.no-product {
+  text-align: center;
+  font-size: 22px;
+  color: #b71c1c;
+  margin-top: 40px;
+  font-weight: bold;
+}
+
+
+
+/* Umumiy container */
+.cart-item {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Mahsulot nomi va soni */
+.cart-item p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* O‘chirish tugmasi */
+.cart-item form button {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cart-item form button:hover {
+  background-color: #e60000;
+}
+
+/* Buyurtma qilish tugmasi */
+form[action="/checkout"] {
+  margin-top: 20px;
+  text-align: right;
+}
+
+form[action="/checkout"] button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form[action="/checkout"] button:hover {
+  background-color: #388e3c;
+}
+
+/* Bo‘sh savat xabari */
+p {
+  font-size: 18px;
+  color: #777;
+  font-style: italic;
+}
+
+/* Buyurtmalar konteyneri */
+.order {
+  background-color: #f9f9f9;
+  border-left: 5px solid #4caf50;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Buyurtma ID va sana */
+.order p {
+  font-size: 16px;
+  margin: 8px 0;
+  color: #333;
+}
+
+/* Mahsulotlar ro‘yxati */
+.order ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.order ul li {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+/* Sarlavha */
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2e7d32;
+  font-size: 28px;
+}
+
+/* Umumiy konteyner */
+.not-found {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  background-color: #f2f2f2;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 404 raqami */
+.not-found h1 {
+  font-size: 120px;
+  color: #d32f2f;
+  margin: 0;
+}
+
+/* Sarlavha */
+.not-found h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Matn */
+.not-found p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Bosh sahifaga havola */
+.not-found a {
+  padding: 12px 24px;
+  background-color: #1976d2;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.not-found a:hover {
+  background-color: #0d47a1;
+}

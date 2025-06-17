@@ -1,0 +1,7 @@
+# npm paketlari chiqish kerak emas
+
+node_modules
+
+# .env file ham chiqmasligi kerak
+
+.env

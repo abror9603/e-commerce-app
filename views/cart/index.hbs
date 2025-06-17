@@ -1,0 +1,19 @@
+<h2>Savat</h2>
+
+{{#if cart.length}}
+  {{#each cart}}
+    <div class="cart-item">
+      <p>{{name}} — {{quantity}} dona</p>
+      <form action="/cart/remove" method="POST">
+        <input type="hidden" name="product_id" value="{{id}}">
+        <button type="submit">O‘chirish</button>
+      </form>
+    </div>
+  {{/each}}
+
+  <form action="/checkout" method="POST">
+    <button type="submit">Buyurtma qilish</button>
+  </form>
+{{else}}
+  <p>Savat bo‘sh</p>
+{{/if}}

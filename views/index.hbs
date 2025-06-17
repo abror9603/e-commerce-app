@@ -1,0 +1,11 @@
+<div class="main-page">
+  <h1>Main page</h1>
+
+  {{#if user}}
+    <h2>Xush kelibsiz, {{user.name}}</h2>
+    <p>Email: {{user.email}}</p>
+    <a href="/logout">Chiqish</a>
+  {{else}}
+    <h2>Ro'yxatdan o'tishingiz yoki Hisobga kirishingiz zarur!</h2>
+  {{/if}}
+</div>

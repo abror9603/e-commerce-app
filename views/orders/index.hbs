@@ -1,0 +1,13 @@
+<h2>Buyurtmalarim</h2>
+
+{{#each orders}}
+  <div class="order">
+    <p><strong>ID:</strong> {{order_id}}</p>
+    <p><strong>Sana:</strong> {{created_at}}</p>
+    <ul>
+      {{#each items}}
+        <li>{{name}} x {{quantity}}</li>
+      {{/each}}
+    </ul>
+  </div>
+{{/each}}
